@@ -106,3 +106,24 @@ body{overflow-x:hidden}
  .nav-list a{font-size:11px!important;letter-spacing:0!important;padding:10px 2px!important;min-width:0;white-space:normal;text-align:center}
  .archive-shell{margin-top:18px}
 }
+
+/* Play entry: header button on desktop, sticky bottom bar on mobile (kept outside .site-header: its backdrop-filter would trap position:fixed) */
+.play-btn{display:inline-flex;align-items:baseline;gap:10px;padding:9px 18px;border:1px solid #bea576;background:#bea576;color:#151a18;text-decoration:none;font:600 14px 'Noto Sans TC',sans-serif;letter-spacing:.2em;border-radius:2px;white-space:nowrap;transition:background .2s,color .2s}
+.play-btn small{font-size:12px;font-weight:500;letter-spacing:.06em;opacity:.8}
+.play-btn:hover,.play-btn:focus-visible{background:#f1e7d1;border-color:#f1e7d1;outline:none}
+@media(min-width:601px){.play-btn{position:absolute;z-index:25;right:20px;top:14px}}
+@media(max-width:800px) and (min-width:601px){.play-btn{position:static;display:flex;width:max-content;margin:14px auto 0}}
+@media(max-width:600px){
+ .play-btn{position:fixed;z-index:30;left:16px;right:16px;bottom:calc(12px + env(safe-area-inset-bottom,0px));justify-content:center;padding:13px 16px;font-size:16px;box-shadow:0 8px 24px #000a}
+ body{padding-bottom:84px}
+}
+
+/* Mobile reading size: body text >= 16px, small print >= 15px, labels >= 12.5px */
+@media(max-width:600px){
+ .archive-shell .page-wrap{font-size:16px!important;line-height:1.85!important}
+ .page-wrap [style*="font-size:12.5px"],.page-wrap [style*="font-size:13px"],.page-wrap [style*="font-size:13.5px"],.page-wrap [style*="font-size:14px"],.page-wrap [style*="font-size:14.5px"],.page-wrap [style*="font-size:15px"]{font-size:16px!important}
+ .page-wrap [style*="font-size:10px"],.page-wrap [style*="font-size:11px"],.page-wrap [style*="font-size:11.5px"],.page-wrap [style*="font-size:12px"]{font-size:15px!important}
+ .page-wrap [style*="font-size:10px"][style*="letter-spacing"],.page-wrap [style*="font-size:11px"][style*="letter-spacing"],.page-wrap [style*="font-size:11.5px"][style*="letter-spacing"],.page-wrap [style*="font-size:12px"][style*="letter-spacing"]{font-size:12.5px!important}
+ .page-turn a{font-size:14px}
+ .page-index{font-size:11px}
+}
