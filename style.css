@@ -127,3 +127,20 @@ body{overflow-x:hidden}
  .page-turn a{font-size:14px}
  .page-index{font-size:11px}
 }
+
+/* 語言切換「中／EN」＋英文版（/en/）：沿用同一組字體，只收窄為中文設計的寬字距 */
+.nav-list a.lang-toggle{display:inline-flex;align-items:center;gap:3px;padding:3px 10px;border:1px solid #6e6249;border-radius:999px;color:#a39c8b;letter-spacing:.04em;line-height:1.4}
+.nav-list a.lang-toggle:hover,.nav-list a.lang-toggle:focus-visible{border-color:#bea576;color:#f1e7d1}
+.lang-toggle .lang-on{color:#f1e7d1}.lang-toggle .lang-sep{color:#6e6249}
+@media(max-width:800px){.nav-list a.lang-toggle{grid-column:1/-1;justify-self:center;align-self:center;margin:4px auto 0;padding:6px 16px!important;border:1px solid #6e6249!important;border-radius:999px;white-space:nowrap}}
+.footer-lang{color:#8d897c}
+html[lang="en"] .nav-list a{letter-spacing:.04em}
+html[lang="en"] .logo{letter-spacing:.06em}
+html[lang="en"] .play-btn{letter-spacing:.08em}
+html[lang="en"] .site-footer{letter-spacing:.08em}
+html[lang="en"] .cover-inner h1{letter-spacing:.06em!important}
+html[lang="en"] .cover-agency,html[lang="en"] .cover-tagline,html[lang="en"] .cover-bottom{letter-spacing:.06em!important}
+html[lang="en"] .cover-quote{letter-spacing:.02em!important}
+html[lang="en"] .archive-shell .page-wrap,html[lang="en"] .page-wrap [style*="letter-spacing"]{letter-spacing:.03em!important}
+html[lang="en"] .page-wrap [style*="font-size:10px"],html[lang="en"] .page-wrap [style*="font-size:11px"],html[lang="en"] .page-wrap [style*="font-size:12px;letter-spacing"]{letter-spacing:.16em!important}
+html[lang="en"] .page-wrap td{overflow-wrap:break-word}
