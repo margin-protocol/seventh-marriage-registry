@@ -144,3 +144,40 @@ html[lang="en"] .cover-quote{letter-spacing:.02em!important}
 html[lang="en"] .archive-shell .page-wrap,html[lang="en"] .page-wrap [style*="letter-spacing"]{letter-spacing:.03em!important}
 html[lang="en"] .page-wrap [style*="font-size:10px"],html[lang="en"] .page-wrap [style*="font-size:11px"],html[lang="en"] .page-wrap [style*="font-size:12px;letter-spacing"]{letter-spacing:.16em!important}
 html[lang="en"] .page-wrap td{overflow-wrap:break-word}
+
+/* ---------- 2026-12 全站稽核 ----------
+   一個網站一種字體：標籤、導覽、按鈕也用思源宋體；小字下限 12px；可以點的地方至少 44px 高。 */
+:focus-visible{outline:2px solid #bea576;outline-offset:3px}
+.nav-list a,.paper-note,.play-btn,.home-cover .cover-overline,.home-directory a .entry-number{font-family:inherit}
+.play-btn:hover,.play-btn:focus-visible{outline-color:#f1e7d1}
+.play-btn:focus-visible{outline:2px solid #f1e7d1;outline-offset:3px}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+.logo{display:inline-flex;align-items:center;gap:.35em;min-height:44px}
+.nav-list a{min-height:44px;font-size:13px!important}
+.nav-list a.lang-toggle{min-height:36px;position:relative}
+.nav-list a.lang-toggle::after{content:"";position:absolute;inset:-5px 0}
+.page-index{font-size:12px}
+.page-index span:last-child{flex:none;white-space:nowrap}
+.site-footer{font-size:12.5px;line-height:2.1}
+.site-footer a{display:inline-block;padding:9px 4px}
+.home-cover .cover-overline{font-size:12px;letter-spacing:.2em}
+.home-cover .cover-agency{font-size:13px}
+.home-cover .cover-quote{font-size:15px}
+.home-cover .cover-bottom{font-size:12.5px}
+@media(min-width:601px){
+ .page-wrap [style*="font-size:10px"],.page-wrap [style*="font-size:11px"],.page-wrap [style*="font-size:11.5px"]{font-size:12.5px!important}
+}
+@media(max-width:600px){
+ .nav-list a{font-size:12.5px!important}
+ .page-index{font-size:12px}
+ .site-footer{font-size:12px}
+ .home-cover .cover-overline{font-size:12px;letter-spacing:.06em}
+ .home-cover .cover-agency{font-size:13px}
+ .home-cover .cover-tagline{font-size:14.5px}
+ .home-cover .cover-quote{font-size:14.5px}
+ .home-cover .cover-bottom{font-size:12.5px}
+ html[lang="en"] .nav-list a{font-size:12px!important;letter-spacing:-.01em!important}
+ html[lang="en"] .home-cover .cover-quote{max-width:15.5em;margin-left:auto;margin-right:auto;text-wrap:balance}
+}
+@media(max-width:374px){html[lang="en"] .nav-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
